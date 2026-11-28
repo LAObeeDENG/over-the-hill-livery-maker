@@ -32,3 +32,9 @@
 想法定下来，就按这款车的官方模板开画。先在原车模型上转一圈，看看字有没有反、门把手会不会挡住主图，再装进游戏，开出车库看一眼。
 
 本地制作和试车用到了 Windows、Python 3.13 和 Steam 版《越过山丘》。具体步骤在这里：[准备环境](references/setup.md) · [领取官方模板](references/artwork.md) · [看原车预览](references/preview.md) · [装进游戏和打包](references/production.md)。
+
+## 使用许可
+
+欢迎用这个 Skill 给自己的车做涂装，也可以改脚本，把改好的工具分享给朋友。仓库中的脚本、技能配置和文档采用 [PolyForm Noncommercial 1.0.0](LICENSE)。分享工具时请附上许可证或许可链接，商业用途需要另行授权。
+
+展示图仅供欣赏，图片及其中游戏、美术和人物相关权利归各自权利人所有。
