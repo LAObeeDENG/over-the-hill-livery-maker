@@ -1,0 +1,4 @@
+interface:
+  display_name: "Over the Hill Livery Maker"
+  short_description: "按主题和车型设计整车涂装，用原车模型核对遮挡，导出游戏可用的皮肤包"
+  default_prompt: "用 $over-the-hill-livery-maker 按这组参考图、我的主题和车型做一套可以进游戏的涂装。"
