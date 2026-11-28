@@ -1,0 +1,4 @@
+Pillow==13.0.0
+numpy==2.5.5
+psd-tools==1.27.0
+UnityPy==1.25.2
